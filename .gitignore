@@ -49,3 +49,6 @@
 **/.env*
 **/.codex/
 **/.aws/
+!/docs/downloads.csv
+!/docs/ASSETS.md
+!/docs/originals.sha256

@@ -52,11 +52,17 @@ blender -b --factory-startup --disable-autoexec -noaudio -t 4 --python-exit-code
 (cd Final && python3 -B bin/mapcut.py)
 ```
 
+## 素材下载
+
+[下载自产素材包（74.35 MiB）](https://github.com/RiverFloodCity/Temple-at-Dusk/releases/download/assets-v1/Temple-originals-v1.zip) · [安装与校验说明](docs/ASSETS.md) · [318 项外部素材下载清单](docs/downloads.csv)
+
+自产包收录庭院古树主干、建筑表面细节和服饰纹样等 20 个文件。运行 `python3 prep/fetch_public.py` 可从 Poly Haven 和 MakeHuman 获取基础素材。上方五塔示例可独立运行。
+
 ## 制作环境与素材
 
 完整生产脚本以 Blender 5.2.1、Cycles、OpenColorIO、OpenEXR 和 FFmpeg 为基础。[依赖记录](studio/requirements.txt) 来自制作工作站的外部 Python 环境。部分批处理脚本使用 Linux 和 NVIDIA OptiX，并依赖本地素材目录与前版场景。
 
-仓库未附带分场工程、角色与飞船模型、原始参考资料、纹理、声音分轨、渲染底片或影片。完整重渲需要这些额外输入。分镜表中的 `.blend` 路径用于记录制作时的对应关系。
+公开内容未附带分场工程、角色与飞船模型、原始参考资料、声音分轨、渲染底片或影片。完整重渲还需补齐分场工程和相关模型等输入。分镜表中的 `.blend` 路径用于记录制作时的对应关系。
 
 ## 许可证
 
