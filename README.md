@@ -56,6 +56,8 @@ blender -b --factory-startup --disable-autoexec -noaudio -t 4 --python-exit-code
 
 [下载自产素材包（74.35 MiB）](https://github.com/RiverFloodCity/Temple-at-Dusk/releases/download/assets-v1/Temple-originals-v1.zip) · [安装与校验说明](docs/ASSETS.md) · [318 项外部素材下载清单](docs/downloads.csv)
 
+[人物、道具与飞船模型来源](docs/MODEL_SOURCES.md)列出正片采用的 17 个来源及 37 个备选与研究来源，附原作者页面、下载入口、制作路径和校验值。第三方模型需另行获取。
+
 自产包收录庭院古树主干、建筑表面细节和服饰纹样等 20 个文件。运行 `python3 prep/fetch_public.py` 可从 Poly Haven 和 MakeHuman 获取基础素材。上方五塔示例可独立运行。
 
 ## 制作环境与素材

@@ -52,3 +52,7 @@
 !/docs/downloads.csv
 !/docs/ASSETS.md
 !/docs/originals.sha256
+!/docs/MODEL_SOURCES.md
+!/docs/model_files.csv
+!/docs/model_sources.csv
+!/docs/ship_collections.csv
