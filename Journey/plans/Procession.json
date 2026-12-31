@@ -1,0 +1,303 @@
+{
+ "cam": "Walk • from the steps into the archive",
+ "views": {
+  "Walk • from the steps into the archive": [
+   [
+    -0.1053,
+    10.8872,
+    2.46
+   ],
+   [
+    0.1508,
+    48.2666,
+    8.7729
+   ],
+   23.33,
+   0.0
+  ],
+  "Deck • from inside": [
+   [
+    -3.26,
+    10.344,
+    2.348
+   ],
+   [
+    -2.154,
+    -8.435,
+    4.36
+   ],
+   25.0,
+   0.0
+  ],
+  "Deck • perspective": [
+   [
+    15.37,
+    -59.44,
+    -3.021
+   ],
+   [
+    0.88,
+    -143.427,
+    5.772
+   ],
+   50.0,
+   0.0
+  ],
+  "Deck • causeway": [
+   [
+    -2.342,
+    -132.846,
+    -2.418
+   ],
+   [
+    4.22,
+    -46.0,
+    19.85
+   ],
+   33.0,
+   0.0
+  ],
+  "Deck • full front": [
+   [
+    -6.873,
+    -116.237,
+    12.673
+   ],
+   [
+    1.417,
+    -4.55,
+    31.572
+   ],
+   31.0,
+   0.0
+  ],
+  "Deck • ledge": [
+   [
+    -14.343,
+    -106.291,
+    -3.211
+   ],
+   [
+    -18.163,
+    -92.862,
+    -1.331
+   ],
+   44.0,
+   0.0
+  ],
+  "Deck • gold": [
+   [
+    -1.461,
+    -97.847,
+    -3.886
+   ],
+   [
+    0.19,
+    -96.673,
+    -4.66
+   ],
+   46.0,
+   0.0
+  ],
+  "Deck • turn": [
+   [
+    16.519,
+    -162.234,
+    3.217
+   ],
+   [
+    9.774,
+    -123.115,
+    -2.215
+   ],
+   35.0,
+   0.0
+  ]
+ },
+ "col": {
+  "19   /   Gallery, openings, coffers": [
+   108,
+   false
+  ],
+  "18   /   Great Hall, centre and crossings": [
+   25,
+   false
+  ],
+  "22   /   The turning • a level walk to the archive": [
+   21,
+   false
+  ],
+  "00   /   Continuous survey": [
+   1,
+   false
+  ],
+  "23   /   North • flights and watch": [
+   11,
+   false
+  ],
+  "14   /   Drawn portico": [
+   33,
+   false
+  ],
+  "00   /   North study positions": [
+   7,
+   false
+  ],
+  "21   /   Reflected sunlight with exterior": [
+   85,
+   false
+  ],
+  "21A  /   West reflectors": [
+   2,
+   false
+  ],
+  "21B  /   Cool returns from the eastern clerestory": [
+   10,
+   false
+  ],
+  "24   /   Lower walk and upper landing": [
+   3,
+   false
+  ],
+  "25   /   Southbound and local traffic": [
+   59,
+   false
+  ]
+ },
+ "lights": [
+  "Vestibule",
+  "Vestibule.001",
+  "Vestibule.002",
+  "Vestibule.003",
+  "Vestibule.004",
+  "Vestibule.005",
+  "Vestibule.006",
+  "Vestibule.007",
+  "Overhead • museum glass",
+  "Overhead • museum glass.001",
+  "Overhead • museum glass.002",
+  "Overhead • museum glass.003",
+  "Overhead • museum glass.004",
+  "Overhead • museum glass.005",
+  "Atelier",
+  "Atelier.001",
+  "Atelier.002",
+  "Atelier.003",
+  "Atelier.004",
+  "Atelier.005",
+  "Atelier.006",
+  "Atelier.007",
+  "Link • borrowed light",
+  "Link • borrowed light.001",
+  "Link • archive medallion",
+  "Link • archive medallion.001",
+  "Link • archive medallion.002",
+  "Link • archive medallion.003",
+  "Link • archive medallion.004",
+  "Link • archive medallion.005",
+  "Link • archive medallion.006",
+  "Link • archive medallion.007",
+  "Return • writing",
+  "Return • writing.001",
+  "Last shaft of daylight",
+  "Gallery • borrowed light",
+  "Light well • grid",
+  "Gallery lamps",
+  "Light at column base",
+  "Gallery • borrowed light.001",
+  "Light well • grid.001",
+  "Gallery lamps.001",
+  "Light at column base.001",
+  "Canopy • cove",
+  "Gallery • borrowed light.002",
+  "Light well • grid.002",
+  "Gallery lamps.002",
+  "Gallery • borrowed light.003",
+  "Light well • grid.003",
+  "Gallery lamps.003",
+  "Canopy • cove.001",
+  "Gallery • borrowed light.004",
+  "Light well • grid.004",
+  "Gallery lamps.004",
+  "Light at column base.002",
+  "Gallery • borrowed light.005",
+  "Light well • grid.005",
+  "Gallery lamps.005",
+  "Light at column base.003",
+  "Canopy • cove.002",
+  "Gallery • borrowed light.006",
+  "Light well • grid.006",
+  "Gallery lamps.006",
+  "Gallery • borrowed light.007",
+  "Light well • grid.007",
+  "Gallery lamps.007",
+  "Canopy • cove.003",
+  "Gallery • borrowed light.008",
+  "Light well • grid.008",
+  "Gallery lamps.008",
+  "Light at column base.004",
+  "Gallery • borrowed light.009",
+  "Light well • grid.009",
+  "Gallery lamps.009",
+  "Light at column base.005",
+  "Canopy • cove.004",
+  "Gallery • borrowed light.010",
+  "Light well • grid.010",
+  "Gallery lamps.010",
+  "Gallery • borrowed light.011",
+  "Light well • grid.011",
+  "Gallery lamps.011",
+  "Canopy • cove.005",
+  "Gallery • borrowed light.012",
+  "Light well • grid.012",
+  "Gallery lamps.012",
+  "Light at column base.006",
+  "Gallery • borrowed light.013",
+  "Light well • grid.013",
+  "Gallery lamps.013",
+  "Light at column base.007",
+  "Canopy • cove.006",
+  "Gallery • borrowed light.014",
+  "Light well • grid.014",
+  "Gallery lamps.014",
+  "Gallery • borrowed light.015",
+  "Light well • grid.015",
+  "Gallery lamps.015",
+  "Canopy • cove.007",
+  "Gallery • borrowed light.016",
+  "Light well • grid.016",
+  "Gallery lamps.016",
+  "Light at column base.008",
+  "Gallery • borrowed light.017",
+  "Light well • grid.017",
+  "Gallery lamps.017",
+  "Light at column base.009",
+  "Canopy • cove.008",
+  "Gallery • borrowed light.018",
+  "Light well • grid.018",
+  "Gallery lamps.018",
+  "Gallery • borrowed light.019",
+  "Light well • grid.019",
+  "Gallery lamps.019",
+  "Canopy • cove.009",
+  "Upper cornice",
+  "Upper cornice.001",
+  "West reflectors • facade",
+  "West reflectors • admit return at west openings",
+  "East slot • high sky",
+  "East slot • on the cornice",
+  "East slot • high sky.001",
+  "East slot • on the cornice.001",
+  "East slot • high sky.002",
+  "East slot • on the cornice.002",
+  "East slot • high sky.003",
+  "East slot • on the cornice.003",
+  "East slot • high sky.004",
+  "East slot • on the cornice.004"
+ ],
+ "end": 3144,
+ "ev": 0.0,
+ "view": "AgX",
+ "variant": "",
+ "size": 366
+}

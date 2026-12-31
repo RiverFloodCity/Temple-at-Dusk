@@ -1,0 +1,284 @@
+{
+ "cam": "V    /    From one stone to the next",
+ "views": {
+  "Nave • west crossing": [
+   [
+    -14.591,
+    88.325,
+    1.612
+   ],
+   [
+    25.0,
+    88.325,
+    4.0
+   ],
+   28.0,
+   0.0
+  ],
+  "Nave • looking back": [
+   [
+    4.639,
+    37.76,
+    3.244
+   ],
+   [
+    -1.936,
+    -0.0,
+    8.24
+   ],
+   23.0,
+   0.0
+  ],
+  "Nave • lateral channel": [
+   [
+    9.976,
+    24.159,
+    1.27
+   ],
+   [
+    9.476,
+    29.91,
+    2.426
+   ],
+   29.5,
+   0.0
+  ],
+  "Nave • record room": [
+   [
+    32.649,
+    88.325,
+    1.54
+   ],
+   [
+    17.461,
+    88.325,
+    2.88
+   ],
+   33.0,
+   0.0
+  ],
+  "Nave • stone and gold": [
+   [
+    -8.649,
+    23.062,
+    1.611
+   ],
+   [
+    -9.604,
+    20.381,
+    1.493
+   ],
+   54.0,
+   0.0
+  ],
+  "Nave • roof": [
+   [
+    2.153,
+    27.26,
+    10.36
+   ],
+   [
+    -4.23,
+    46.04,
+    24.87
+   ],
+   23.0,
+   0.0
+  ],
+  "Nave • long": [
+   [
+    0.0,
+    8.846,
+    1.856
+   ],
+   [
+    0.0,
+    88.382,
+    13.28
+   ],
+   22.0,
+   0.055
+  ],
+  "Nave • walk": [
+   [
+    3.495,
+    22.888,
+    1.524
+   ],
+   [
+    3.151,
+    44.101,
+    2.961
+   ],
+   48.0,
+   0.0
+  ],
+  "Nave • gallery": [
+   [
+    17.221,
+    78.781,
+    1.52
+   ],
+   [
+    16.58,
+    55.01,
+    3.438
+   ],
+   34.0,
+   0.0
+  ],
+  "V    /    From one stone to the next": [
+   [
+    -4.2118,
+    17.471,
+    1.6751
+   ],
+   [
+    -1.4915,
+    34.7154,
+    4.5218
+   ],
+   23.25,
+   0.013
+  ]
+ },
+ "col": {
+  "18   /   Great Hall, centre and crossings": [
+   25,
+   false
+  ],
+  "19   /   Gallery, openings, coffers": [
+   108,
+   false
+  ],
+  "21   /   Reflected sunlight": [
+   86,
+   false
+  ],
+  "15   /   Four arts • from inside": [
+   33,
+   false
+  ],
+  "20   /   In transit": [
+   639,
+   false
+  ],
+  "00   /   Interior moves": [
+   10,
+   false
+  ]
+ },
+ "lights": [
+  "Vestibule",
+  "Vestibule.001",
+  "Vestibule.002",
+  "Vestibule.003",
+  "Vestibule.004",
+  "Vestibule.005",
+  "Vestibule.006",
+  "Vestibule.007",
+  "Overhead • museum glass",
+  "Overhead • museum glass.001",
+  "Overhead • museum glass.002",
+  "Overhead • museum glass.003",
+  "Overhead • museum glass.004",
+  "Overhead • museum glass.005",
+  "Atelier",
+  "Atelier.001",
+  "Atelier.002",
+  "Atelier.003",
+  "Atelier.004",
+  "Atelier.005",
+  "Atelier.006",
+  "Atelier.007",
+  "Last shaft of daylight",
+  "West reflectors",
+  "Gallery • borrowed light",
+  "Light well • grid",
+  "Gallery lamps",
+  "Light at column base",
+  "Gallery • borrowed light.001",
+  "Light well • grid.001",
+  "Gallery lamps.001",
+  "Light at column base.001",
+  "Canopy • cove",
+  "Gallery • borrowed light.002",
+  "Light well • grid.002",
+  "Gallery lamps.002",
+  "Gallery • borrowed light.003",
+  "Light well • grid.003",
+  "Gallery lamps.003",
+  "Canopy • cove.001",
+  "Gallery • borrowed light.004",
+  "Light well • grid.004",
+  "Gallery lamps.004",
+  "Light at column base.002",
+  "Gallery • borrowed light.005",
+  "Light well • grid.005",
+  "Gallery lamps.005",
+  "Light at column base.003",
+  "Canopy • cove.002",
+  "Gallery • borrowed light.006",
+  "Light well • grid.006",
+  "Gallery lamps.006",
+  "Gallery • borrowed light.007",
+  "Light well • grid.007",
+  "Gallery lamps.007",
+  "Canopy • cove.003",
+  "Gallery • borrowed light.008",
+  "Light well • grid.008",
+  "Gallery lamps.008",
+  "Light at column base.004",
+  "Gallery • borrowed light.009",
+  "Light well • grid.009",
+  "Gallery lamps.009",
+  "Light at column base.005",
+  "Canopy • cove.004",
+  "Gallery • borrowed light.010",
+  "Light well • grid.010",
+  "Gallery lamps.010",
+  "Gallery • borrowed light.011",
+  "Light well • grid.011",
+  "Gallery lamps.011",
+  "Canopy • cove.005",
+  "Gallery • borrowed light.012",
+  "Light well • grid.012",
+  "Gallery lamps.012",
+  "Light at column base.006",
+  "Gallery • borrowed light.013",
+  "Light well • grid.013",
+  "Gallery lamps.013",
+  "Light at column base.007",
+  "Canopy • cove.006",
+  "Gallery • borrowed light.014",
+  "Light well • grid.014",
+  "Gallery lamps.014",
+  "Gallery • borrowed light.015",
+  "Light well • grid.015",
+  "Gallery lamps.015",
+  "Canopy • cove.007",
+  "Gallery • borrowed light.016",
+  "Light well • grid.016",
+  "Gallery lamps.016",
+  "Light at column base.008",
+  "Gallery • borrowed light.017",
+  "Light well • grid.017",
+  "Gallery lamps.017",
+  "Light at column base.009",
+  "Canopy • cove.008",
+  "Gallery • borrowed light.018",
+  "Light well • grid.018",
+  "Gallery lamps.018",
+  "Gallery • borrowed light.019",
+  "Light well • grid.019",
+  "Gallery lamps.019",
+  "Canopy • cove.009",
+  "Upper cornice",
+  "Upper cornice.001"
+ ],
+ "end": 168,
+ "ev": 0.0,
+ "view": "AgX",
+ "variant": "dolly+plant+marshal+ease+prior+school+nape+root+stagger+flock+portrait+iris+candle+studious+bristle+folio+nape+root+oiled+cast.Eran.15+cast.Oren.14+cast.Issa.4+cast.Nalo.18+glide+fig+cast.Sora.8+cast.Kei.20+cast.Milo.13+apricot+turn+layover+lilt+tuck+gird+roundel+ferrulefit+phrase+balance+gore+breakaway+purl+beacon+level+roll+grounded+footfall+turnup+linethread+pocket+waistband+reed+narrowband+tang+flax+handsfree+herringbone+chalkline+clearpath+basting+buskin+fell+returnpleat+piecing+tufasill+wellair+ferrule+zenithmark+cameo+burnished+altofit",
+ "size": 902
+}

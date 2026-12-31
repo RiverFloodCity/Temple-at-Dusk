@@ -1,0 +1,139 @@
+{
+ "cam": "X   /   before the last bell",
+ "views": {
+  "Sala • rear": [
+   [
+    8.338,
+    6.132,
+    2.33
+   ],
+   [
+    -0.857,
+    -2.483,
+    2.537
+   ],
+   23.0,
+   0.0
+  ],
+  "Sala • fitted": [
+   [
+    -4.324,
+    -6.971,
+    1.111
+   ],
+   [
+    -5.662,
+    -8.728,
+    1.416
+   ],
+   49.0,
+   0.0
+  ],
+  "Sala • sunward": [
+   [
+    2.351,
+    -6.716,
+    1.353
+   ],
+   [
+    -3.276,
+    4.819,
+    3.471
+   ],
+   26.0,
+   0.0
+  ],
+  "Sala • threshold": [
+   [
+    13.39,
+    0.184,
+    1.48
+   ],
+   [
+    -0.0,
+    0.416,
+    2.146
+   ],
+   21.0,
+   0.0
+  ],
+  "X   /   before the last bell": [
+   [
+    5.3729,
+    -7.8627,
+    2.3131
+   ],
+   [
+    1.2411,
+    -0.9061,
+    1.3048
+   ],
+   22.82,
+   0.0
+  ]
+ },
+ "col": {
+  "11  /  Salle of the setting sun": [
+   35,
+   false
+  ],
+  "01 / Clerestory": [
+   13,
+   false
+  ],
+  "00   /   lenses": [
+   5,
+   false
+  ],
+  "40   /   Circle of students": [
+   392,
+   false
+  ]
+ },
+ "lights": [
+  "Cast light • corner",
+  "Cast light • corner.001",
+  "Cast light • corner.002",
+  "Cast light • corner.003",
+  "Last shaft of daylight",
+  "Ochre • last return of the sun",
+  "The lower glass • blue return",
+  "East • last daylight",
+  "Zenith • burnished lantern",
+  "North / cool air",
+  "North / cool air.001",
+  "North / cool air.002",
+  "West / silk",
+  "West / silk.001",
+  "Plaster return",
+  "Spill • Kei",
+  "Spill • Kei.001",
+  "Spill • Kei.002",
+  "Spill • Kei.003",
+  "Spill • Milo",
+  "Spill • Milo.001",
+  "Spill • Milo.002",
+  "Spill • Milo.003",
+  "Spill • Rani",
+  "Spill • Rani.001",
+  "Spill • Rani.002",
+  "Spill • Rani.003",
+  "Spill • Pell",
+  "Spill • Pell.001",
+  "Spill • Pell.002",
+  "Spill • Pell.003",
+  "Spill • Nima",
+  "Spill • Nima.001",
+  "Spill • Nima.002",
+  "Spill • Nima.003",
+  "Spill • Tero",
+  "Spill • Tero.001",
+  "Spill • Tero.002",
+  "Spill • Tero.003"
+ ],
+ "end": 144,
+ "ev": 0.0,
+ "view": "AgX",
+ "variant": "tiles+raised+slant+grasp+plant+marshal+facing+keeper+balance+auricle+louvers+front+attuned+feather+sidepart+downy+buoys+crane+eastlight+portico+triglyph+watch+pivot+chalk+honed+inlaid+nacre+recall+leaded+gilding+groundglass+returning+honey+cadence+hangtime+lifted+linen+glide+cast.Kei.20+cast.Milo.13+cast.Sora.8+cast.Issa.22+apricot+domes+marksman+portrait+root+iris+candle+bristle+turn+cradle+layover+counter+turnup+narrowband+tierce+redoubt+piping+guardfold+edgefold+lilt+gird+baton+lesson+clearpath+basting+buskin+fell+returnpleat+slatecap+batten+dismiss+liftfloat",
+ "size": 447
+}

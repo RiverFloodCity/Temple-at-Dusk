@@ -1,0 +1,236 @@
+{
+ "cam": "III   /   Last landing",
+ "views": {
+  "Gate • frontal": [
+   [
+    0.0,
+    -43.522,
+    0.364
+   ],
+   [
+    0.0,
+    -3.0,
+    10.26
+   ],
+   24.0,
+   0.0
+  ],
+  "Gate • inner return": [
+   [
+    -3.26,
+    10.344,
+    2.348
+   ],
+   [
+    -2.154,
+    -8.435,
+    4.36
+   ],
+   25.0,
+   0.0
+  ],
+  "Gate • pedestal": [
+   [
+    -10.033,
+    -10.449,
+    1.47
+   ],
+   [
+    -11.613,
+    -8.248,
+    1.463
+   ],
+   58.0,
+   0.0
+  ],
+  "Gate • locks": [
+   [
+    -5.316,
+    -1.584,
+    1.652
+   ],
+   [
+    -6.412,
+    0.33,
+    1.345
+   ],
+   61.0,
+   0.0
+  ],
+  "Gate • Founder portrait": [
+   [
+    -10.141,
+    -17.236,
+    9.713
+   ],
+   [
+    -13.22,
+    -5.69,
+    14.102
+   ],
+   41.0,
+   0.0
+  ],
+  "Steps • close": [
+   [
+    1.88,
+    -21.69,
+    -2.624
+   ],
+   [
+    0.517,
+    -19.776,
+    -2.39
+   ],
+   48.0,
+   0.0
+  ],
+  "III   /   Last landing": [
+   [
+    1.5728,
+    -28.1284,
+    -2.714
+   ],
+   [
+    0.0703,
+    -10.5092,
+    0.7211
+   ],
+   21.06,
+   0.142
+  ]
+ },
+ "col": {
+  "15   /   Four arts • north": [
+   33,
+   false
+  ],
+  "18   /   Great Hall, centre and crossings": [
+   25,
+   false
+  ],
+  "19   /   Gallery, openings, coffers": [
+   108,
+   false
+  ],
+  "21   /   Reflected sunlight": [
+   52,
+   false
+  ],
+  "16   /   Back from the front": [
+   434,
+   false
+  ],
+  "17   /   First evening": [
+   24,
+   false
+  ],
+  "00   /   Arrivals": [
+   7,
+   false
+  ]
+ },
+ "lights": [
+  "Vestibule",
+  "Vestibule.001",
+  "Vestibule.002",
+  "Vestibule.003",
+  "Vestibule.004",
+  "Vestibule.005",
+  "Vestibule.006",
+  "Vestibule.007",
+  "Overhead • museum glass",
+  "Overhead • museum glass.001",
+  "Overhead • museum glass.002",
+  "Overhead • museum glass.003",
+  "Overhead • museum glass.004",
+  "Overhead • museum glass.005",
+  "Atelier",
+  "Atelier.001",
+  "Atelier.002",
+  "Atelier.003",
+  "Atelier.004",
+  "Atelier.005",
+  "Atelier.006",
+  "Atelier.007",
+  "Gallery • borrowed light",
+  "Light well • grid",
+  "Gallery • borrowed light.001",
+  "Light well • grid.001",
+  "Canopy • cove",
+  "Gallery • borrowed light.002",
+  "Light well • grid.002",
+  "Gallery • borrowed light.003",
+  "Light well • grid.003",
+  "Canopy • cove.001",
+  "Gallery • borrowed light.004",
+  "Light well • grid.004",
+  "Gallery • borrowed light.005",
+  "Light well • grid.005",
+  "Canopy • cove.002",
+  "Gallery • borrowed light.006",
+  "Light well • grid.006",
+  "Gallery • borrowed light.007",
+  "Light well • grid.007",
+  "Canopy • cove.003",
+  "Gallery • borrowed light.008",
+  "Light well • grid.008",
+  "Gallery • borrowed light.009",
+  "Light well • grid.009",
+  "Canopy • cove.004",
+  "Gallery • borrowed light.010",
+  "Light well • grid.010",
+  "Gallery • borrowed light.011",
+  "Light well • grid.011",
+  "Canopy • cove.005",
+  "Gallery • borrowed light.012",
+  "Light well • grid.012",
+  "Gallery • borrowed light.013",
+  "Light well • grid.013",
+  "Canopy • cove.006",
+  "Gallery • borrowed light.014",
+  "Light well • grid.014",
+  "Gallery • borrowed light.015",
+  "Light well • grid.015",
+  "Canopy • cove.007",
+  "Gallery • borrowed light.016",
+  "Light well • grid.016",
+  "Gallery • borrowed light.017",
+  "Light well • grid.017",
+  "Canopy • cove.008",
+  "Gallery • borrowed light.018",
+  "Light well • grid.018",
+  "Gallery • borrowed light.019",
+  "Light well • grid.019",
+  "Canopy • cove.009",
+  "Upper cornice",
+  "Upper cornice.001",
+  "Last shaft of daylight",
+  "Sodium • from below",
+  "Cloud return",
+  "Sloped daylight",
+  "Sloped daylight.001",
+  "Sodium • from below.001",
+  "Cloud return.001",
+  "Sloped daylight.002",
+  "Sloped daylight.003",
+  "Sodium • from below.002",
+  "Cloud return.002",
+  "Sloped daylight.004",
+  "Sloped daylight.005",
+  "Sodium • from below.003",
+  "Cloud return.003",
+  "Sloped daylight.006",
+  "Sloped daylight.007",
+  "Afternoon return",
+  "Warm doorframe",
+  "Afternoon return.001",
+  "Warm doorframe.001",
+  "Bounce from the landing"
+ ],
+ "end": 120,
+ "ev": 0.0,
+ "view": "AgX",
+ "variant": "rise+plant+marshal+ease+nape+root+flutes+peen+chase+portrait+iris+candle+studious+bristle+folio+oiled+cast.Eran.15+cast.Oren.14+cast.Issa.4+cast.Nalo.18+cast.Kesen.16+cast.Bari.16+fig+gauntlet+glide+lilt+tuck+gird+roundel+ferrulefit+phrase+balance+gore+breakaway+wingbeat+refit+purl+beacon+threshold+baldric+palmfold+guardseam+oiled+knuckle+pace+opticrail+tufasill+piecing+cameo+burnished+altofit",
+ "size": 684
+}

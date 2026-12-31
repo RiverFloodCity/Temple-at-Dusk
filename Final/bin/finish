@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")/.."
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2 PYTHONDONTWRITEBYTECODE=1
+py=../.venv/bin/python
+nice -n17 ionice -c2 -n7 "$py" -B bin/master.py watch >>log/Master.log 2>&1
+test -f media/Temple_at_Dusk_III_HD.mp4
+nice -n17 "$py" -B bin/verify.py >log/Check.log 2>&1
+bash bin/roll timeline build >log/Edit.log 2>&1
+nice -n17 "$py" -B bin/screen.py media/Temple_at_Dusk_III_HD.mp4 >log/Playback.log 2>&1
+tail -4 log/Check.log;tail -1 log/Edit.log;tail -1 log/Playback.log

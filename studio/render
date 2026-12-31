@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname -- "$0")/.."
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=2
+export PYTHONNOUSERSITE=1
+export PULSE_SERVER=unix:/dev/null
+export BLENDER_USER_CONFIG="$PWD/work/cache/blender-config"
+export BLENDER_USER_SCRIPTS="$PWD/work/cache/blender-scripts"
+export XDG_CACHE_HOME="$PWD/work/cache"
+export TMPDIR="$PWD/work/cache/tmp"
+mkdir -p "$TMPDIR" "$BLENDER_USER_CONFIG" "$BLENDER_USER_SCRIPTS" work/render work/logs
+bin="${BLENDER:-$HOME/blender-5.2.1/blender}"
+if [ -z "${BLENDER:-}" ] && [ ! -x "$bin" ]; then bin=blender; fi
+exec nice -n 12 ionice -c 2 -n 7 "$bin" -b --factory-startup --disable-autoexec -noaudio -t "${TEMPLE_THREADS:-8}" --python-exit-code 1 -P studio/film.py -- "$@"

@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -u
+cd "$(dirname "$0")/.."
+while true; do
+ if test -e cache/hold;then exit 75;fi
+ bash bin/roll capture >> log/Capture.log 2>&1
+ rc=$?
+ if [ "$rc" -ne 75 ] || test -e cache/hold;then tail -8 log/Capture.log;exit "$rc";fi
+ sleep 120
+done

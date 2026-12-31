@@ -1,0 +1,259 @@
+{
+ "cam": "XXIV   /   Coming in",
+ "views": {
+  "Apron • stern": [
+   [
+    -49.1526,
+    24.9955,
+    2.997
+   ],
+   [
+    -32.4723,
+    21.8925,
+    5.2666
+   ],
+   27.26,
+   0.0
+  ],
+  "Apron • engine": [
+   [
+    -30.9759,
+    16.0014,
+    5.311
+   ],
+   [
+    -25.7039,
+    15.7943,
+    4.8719
+   ],
+   43.35,
+   0.0
+  ],
+  "Apron • snout": [
+   [
+    -6.7653,
+    -4.1563,
+    3.548
+   ],
+   [
+    -7.0714,
+    1.5442,
+    3.5849
+   ],
+   47.62,
+   0.0
+  ],
+  "Apron • courier": [
+   [
+    19.0096,
+    8.8225,
+    8.246
+   ],
+   [
+    -1.452,
+    11.2803,
+    6.7997
+   ],
+   29.21,
+   0.0
+  ],
+  "Apron • receiving": [
+   [
+    -3.4202,
+    -22.3123,
+    7.33
+   ],
+   [
+    -8.0112,
+    -5.1006,
+    6.6583
+   ],
+   31.87,
+   0.0
+  ],
+  "Apron • painted trim": [
+   [
+    -7.6274,
+    -0.2301,
+    8.41
+   ],
+   [
+    -7.2276,
+    8.6351,
+    5.4102
+   ],
+   58.74,
+   0.0
+  ],
+  "Apron • aft": [
+   [
+    -30.8363,
+    43.7175,
+    2.297
+   ],
+   [
+    -21.6387,
+    30.2473,
+    5.0749
+   ],
+   25.86,
+   0.0
+  ],
+  "Apron • fairlead": [
+   [
+    -10.1375,
+    -11.0372,
+    1.48
+   ],
+   [
+    -11.8906,
+    8.7929,
+    4.8739
+   ],
+   35.51,
+   0.0
+  ],
+  "Apron • over the jetway": [
+   [
+    -6.3027,
+    -9.8995,
+    11.31
+   ],
+   [
+    -9.2408,
+    10.2137,
+    3.1959
+   ],
+   39.0,
+   0.0
+  ],
+  "Apron • step and latch": [
+   [
+    -3.901,
+    0.2534,
+    2.793
+   ],
+   [
+    -5.5996,
+    5.0358,
+    2.5306
+   ],
+   48.0,
+   0.0
+  ],
+  "Apron • fan": [
+   [
+    -9.8334,
+    7.5784,
+    2.06
+   ],
+   [
+    -4.9879,
+    6.1753,
+    1.9119
+   ],
+   35.0,
+   0.0
+  ],
+  "Apron • dock 03": [
+   [
+    -9.636,
+    -9.321,
+    2.166
+   ],
+   [
+    -1.11,
+    5.654,
+    2.034
+   ],
+   31.0,
+   0.0
+  ],
+  "Apron • incoming": [
+   [
+    -17.1,
+    14.0,
+    9.466
+   ],
+   [
+    -2.921,
+    4.838,
+    2.214
+   ],
+   35.0,
+   0.0
+  ],
+  "Apron • traffic": [
+   [
+    1.234,
+    -2.741,
+    0.787
+   ],
+   [
+    0.216,
+    5.388,
+    1.236
+   ],
+   32.0,
+   0.0
+  ],
+  "XXIV   /   Coming in": [
+   [
+    0.5549,
+    -7.9188,
+    1.2359
+   ],
+   [
+    -0.7234,
+    3.7031,
+    2.0934
+   ],
+   26.13,
+   0.0
+  ]
+ },
+ "col": {
+  "63  /  Landing deck • near": [
+   3,
+   false
+  ],
+  "64  /  The returning packet": [
+   1,
+   false
+  ],
+  "65  /  Sundown": [
+   15,
+   false
+  ],
+  "66  /  The last passenger": [
+   561,
+   false
+  ],
+  "00  /  Across the bay": [
+   15,
+   false
+  ]
+ },
+ "lights": [
+  "Last shaft of daylight",
+  "Aft gangway",
+  "Reflected tiger stripes",
+  "Craneside return",
+  "Sun leaf",
+  "Sun on the wing",
+  "Return from waterworks",
+  "Access hatch",
+  "Gilt spar",
+  "Under the cabin",
+  "A cool edge",
+  "Threshold • white return",
+  "Threshold • narrow skylight",
+  "Threshold • beacon reflected",
+  "Ramp • daylight from above"
+ ],
+ "end": 192,
+ "ev": 0.0,
+ "view": "AgX",
+ "variant": "slip+shipwright+nozzles+portrait+root+plant+marshal+ease+iris+candle+vellum+cashmere+bristle+jaw+turn+nape+studious+gauntlet+oiled+sentinel+cadence+umbra+fade+downy+feather+sidepart+glide+meridian+salt+linecoat+belting+shin+brace+ranking+skirts+hardhat+kit+grease+atEase+scoring+oxblood+landing+blueguest+cross+keel+glint+streaks+answer+shoulders+stride+outfall+unload+window+ferrule+windscreen+reticle+rivet+lilt+tuck+gird+roundel+ferrulefit+phrase+dockmaster+breakaway+outpost+gloria+sickle+refit+purl+beacon+sling+level+gusset+roll+grounded+footfall+gangway+climb+whistle+porter+watch+orderly+latch+feldspar+recognition+parallax+receiver+highseal+curvebinding+fireclay+louvre+scree+chine+laminated+dormer+iceclear+thruster+smolder+husk+transom+powercart+drydock+detailwing+ashfall+quoin+capstan+levelling+rivetcaps+fulcrum+sill+vista",
+ "size": 597
+}

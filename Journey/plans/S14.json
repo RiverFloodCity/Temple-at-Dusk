@@ -1,0 +1,113 @@
+{
+ "cam": "XIV   /   the last stripe",
+ "views": {
+  "Cell • across the rug": [
+   [
+    2.917,
+    1.746,
+    1.965
+   ],
+   [
+    -0.376,
+    -1.11,
+    0.912
+   ],
+   26.0,
+   0.0
+  ],
+  "Cell • fabric": [
+   [
+    -0.736,
+    -1.251,
+    0.746
+   ],
+   [
+    -0.191,
+    -0.103,
+    0.416
+   ],
+   62.0,
+   0.0
+  ],
+  "Cell • crease": [
+   [
+    1.129,
+    -2.819,
+    1.059
+   ],
+   [
+    -0.0,
+    -0.111,
+    0.868
+   ],
+   54.0,
+   0.0
+  ],
+  "Cell • stillness": [
+   [
+    -2.776,
+    -3.097,
+    1.28
+   ],
+   [
+    -0.05,
+    0.155,
+    0.966
+   ],
+   38.0,
+   0.0
+  ],
+  "XIV   /   the last stripe": [
+   [
+    2.0797,
+    -3.9971,
+    1.3402
+   ],
+   [
+    0.143,
+    -0.0199,
+    1.0473
+   ],
+   23.54,
+   0.0
+  ]
+ },
+ "col": {
+  "13   /   A cell in the north gallery": [
+   41,
+   false
+  ],
+  "40   /   Cypress": [
+   22,
+   false
+  ],
+  "01  /  The moving light": [
+   8,
+   false
+  ],
+  "00   /   One breath": [
+   5,
+   false
+  ]
+ },
+ "lights": [
+  "A glimmer from inside the arch",
+  "Candle • reflected flame",
+  "Candle • reflected flame.001",
+  "Candle • reflected flame.002",
+  "Warm stone / haptic",
+  "Reflected parchment",
+  "Blue return",
+  "Last shaft of daylight",
+  "Clerestory return",
+  "Clay reflection",
+  "Wall return / dusk",
+  "Low west • reflected lace",
+  "The far wall • straw"
+ ],
+ "end": 144,
+ "ev": 0.0,
+ "view": "AgX",
+ "variant": "ember+steward+root+portrait+cashmere+jaw+cowl+charcoal+pooling+silks+insignia+offering+stillpoint+offertory+fillet+cast.Ruen.1+mantis+cypress+lakelight+sundown+decrescendo+vista+beeswax",
+ "size": 77
+}

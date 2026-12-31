@@ -1,0 +1,370 @@
+{
+ "cam": "XVI  /  full chamber",
+ "views": {
+  "Reverse": [
+   [
+    1.039,
+    6.923,
+    2.011
+   ],
+   [
+    -0.0,
+    1.21,
+    1.01
+   ],
+   21.0,
+   0.0
+  ],
+  "Copper": [
+   [
+    -2.11,
+    4.138,
+    0.823
+   ],
+   [
+    -10.5107,
+    -1.2507,
+    1.4479
+   ],
+   54.0,
+   0.0
+  ],
+  "S16 • twelve seats": [
+   [
+    0.1527,
+    -6.7457,
+    2.1171
+   ],
+   [
+    -0.0651,
+    0.3018,
+    0.9527
+   ],
+   19.31,
+   0.0
+  ],
+  "XVI  /  full chamber": [
+   [
+    -0.0758,
+    -7.7925,
+    2.216
+   ],
+   [
+    0.0185,
+    -0.0018,
+    0.9164
+   ],
+   18.4,
+   0.0
+  ],
+  "Audition • Thenn": [
+   [
+    -1.3004,
+    2.2776,
+    1.247
+   ],
+   [
+    -3.1827,
+    3.1827,
+    0.849
+   ],
+   47.0,
+   0.0
+  ],
+  "Audition • Ysol": [
+   [
+    0.2588,
+    2.5499,
+    1.247
+   ],
+   [
+    1.1649,
+    4.3476,
+    0.849
+   ],
+   45.0,
+   0.0
+  ],
+  "Audition • Suvi": [
+   [
+    1.2373,
+    -2.2877,
+    1.247
+   ],
+   [
+    1.1649,
+    -4.3476,
+    0.849
+   ],
+   53.0,
+   0.0
+  ],
+  "Audition • Oren": [
+   [
+    -1.131,
+    -2.3162,
+    1.247
+   ],
+   [
+    -1.1649,
+    -4.3476,
+    0.849
+   ],
+   49.0,
+   0.0
+  ],
+  "Audition • Tisse": [
+   [
+    -2.3359,
+    1.0576,
+    1.247
+   ],
+   [
+    -4.3476,
+    1.1649,
+    0.849
+   ],
+   49.0,
+   0.0
+  ],
+  "Audition • Ruen": [
+   [
+    -0.9591,
+    2.3623,
+    1.247
+   ],
+   [
+    -1.1649,
+    4.3476,
+    0.948
+   ],
+   46.0,
+   0.0
+  ],
+  "Audition • Voll": [
+   [
+    -2.5766,
+    -0.1593,
+    1.247
+   ],
+   [
+    -4.3476,
+    -1.1649,
+    0.849
+   ],
+   48.0,
+   0.0
+  ],
+  "Audition • Salme": [
+   [
+    2.61,
+    0.0347,
+    1.247
+   ],
+   [
+    4.3476,
+    1.1649,
+    0.849
+   ],
+   47.0,
+   0.0
+  ],
+  "Audition • Una": [
+   [
+    2.1722,
+    -1.4057,
+    1.247
+   ],
+   [
+    3.1827,
+    -3.1827,
+    0.849
+   ],
+   47.0,
+   0.0
+  ],
+  "Audition • Ilu": [
+   [
+    1.3838,
+    2.1942,
+    1.247
+   ],
+   [
+    3.1827,
+    3.1827,
+    0.849
+   ],
+   53.0,
+   0.0
+  ],
+  "Audition • raised": [
+   [
+    -0.1969,
+    3.08,
+    1.131
+   ],
+   [
+    -1.1898,
+    4.4404,
+    0.976
+   ],
+   64.0,
+   0.0
+  ],
+  "Audition • profile": [
+   [
+    -2.2005,
+    3.3517,
+    0.977
+   ],
+   [
+    -1.1867,
+    4.4288,
+    0.917
+   ],
+   59.0,
+   0.0
+  ],
+  "Lantern • upholstery": [
+   [
+    1.4284,
+    3.2371,
+    1.106
+   ],
+   [
+    3.0158,
+    3.3679,
+    0.739
+   ],
+   62.0,
+   0.0
+  ],
+  "Lantern • vacant": [
+   [
+    -1.1094,
+    -2.9437,
+    1.148
+   ],
+   [
+    -3.3022,
+    -3.3022,
+    0.741
+   ],
+   43.0,
+   0.0
+  ],
+  "Lantern • raised seam": [
+   [
+    -1.4312,
+    2.9161,
+    1.035
+   ],
+   [
+    -3.066,
+    3.1509,
+    0.563
+   ],
+   51.0,
+   0.0
+  ]
+ },
+ "col": {
+  "50  /  The high council lantern": [
+   16,
+   false
+  ],
+  "51  /  Twelve places at the table": [
+   37,
+   false
+  ],
+  "52  /  The session": [
+   439,
+   false
+  ],
+  "54  /  The high sun, below the horizon": [
+   66,
+   false
+  ],
+  "76 / Aerolanes, seen through glass.001": [
+   123,
+   false
+  ],
+  "55   /   Cast, seams and seats": [
+   15,
+   false
+  ]
+ },
+ "lights": [
+  "Lift ceiling",
+  "Lift side",
+  "Gate bounce",
+  "Lift side.001",
+  "Gate bounce.001",
+  "Dying coda",
+  "Cloud bank",
+  "Cool horizon",
+  "Oculus",
+  "Downlight 00",
+  "Linear return 00",
+  "Downlight 01",
+  "Linear return 01",
+  "Downlight 02",
+  "Linear return 02",
+  "Downlight 03",
+  "Linear return 03",
+  "Downlight 04",
+  "Linear return 04",
+  "Downlight 05",
+  "Linear return 05",
+  "Downlight 06",
+  "Linear return 06",
+  "Downlight 07",
+  "Linear return 07",
+  "Downlight 08",
+  "Linear return 08",
+  "Downlight 09",
+  "Linear return 09",
+  "Downlight 10",
+  "Linear return 10",
+  "Downlight 11",
+  "Linear return 11",
+  "Ivory return 11",
+  "Lantern return 11",
+  "Ivory return 0",
+  "Lantern return 0",
+  "Ivory return 1",
+  "Lantern return 1",
+  "Ivory return 9",
+  "Lantern return 9",
+  "Ivory return 10",
+  "Lantern return 10",
+  "Cool side spill",
+  "Western bounce 0",
+  "Reflected pane 0",
+  "Lintel 0",
+  "Western bounce 11",
+  "Reflected pane 11",
+  "Lintel 11",
+  "Dark water",
+  "Painted pier",
+  "Writing slit",
+  "Evening arch",
+  "Southern vent",
+  "Side door • filigree",
+  "Cool upright • nickel",
+  "Narrow edge • frieze",
+  "Azurite • inner return",
+  "Brush gold • under rail",
+  "Last blue panel",
+  "Quiet horizon",
+  "Western long strip",
+  "Oculus • centrepiece",
+  "Dying coda • through gauze",
+  "Northern opening"
+ ],
+ "end": 144,
+ "ev": 0.0,
+ "view": "AgX",
+ "variant": "last+late+steward+root+portrait+iris+candle+bristle+jaw+nape+insignia+studious+upholstery+plication+turnback+convene+spline+sheaf+quietfold+slipper+tailored+channel+consent+mica+unwind+edged+sighting+sartor+anemone+cascade+padding+afterlight+lastrow+veiled+penumbra+repose+hush+breve+speech+louvre+ambergris+accent+horn+agebands+linework+relax+silversmith+pads+padform+reserve+oiled+answer+cast.Ruen.1+cast.Ysol.11+cast.Salme.5+cast.Oren.2+cast.Thenn.6+filter+claws+cast.Ilu.7+pearl+alabaster+coronet+leaf+kelp+sarga+abate+strand+lagoon+pewter+wax+brine+silt+cast.Suvi.9+nimbus+layover+riverbed+nodding+basin+sediment+runoff+sable+gorge+standfall+hollow+cameo+altofit",
+ "size": 697
+}

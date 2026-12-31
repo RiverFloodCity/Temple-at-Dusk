@@ -1,0 +1,462 @@
+{
+ "cam": "Gold 22",
+ "views": {
+  "Court • reverse": [
+   [
+    35.618,
+    4.96,
+    4.196
+   ],
+   [
+    13.944,
+    -2.459,
+    3.084
+   ],
+   24.0,
+   0.0
+  ],
+  "Court • wood": [
+   [
+    20.763,
+    -1.17,
+    1.176
+   ],
+   [
+    24.1,
+    0.85,
+    1.604
+   ],
+   38.0,
+   0.0
+  ],
+  "Court • branches": [
+   [
+    18.881,
+    -2.885,
+    6.181
+   ],
+   [
+    22.363,
+    -4.468,
+    6.185
+   ],
+   37.0,
+   0.0
+  ],
+  "Court • drifts": [
+   [
+    20.773,
+    -4.697,
+    0.683
+   ],
+   [
+    22.713,
+    -1.107,
+    0.275
+   ],
+   46.0,
+   0.0
+  ],
+  "Court • approach": [
+   [
+    13.049,
+    9.927,
+    2.546
+   ],
+   [
+    23.28,
+    -0.94,
+    3.861
+   ],
+   25.0,
+   0.0
+  ],
+  "XIII   /   gold and umber": [
+   [
+    13.7493,
+    -9.9015,
+    1.3963
+   ],
+   [
+    23.2586,
+    0.7215,
+    4.214
+   ],
+   21.32,
+   0.0
+  ],
+  "Gold 22": [
+   [
+    29.1628,
+    4.5054,
+    0.3558
+   ],
+   [
+    25.2699,
+    5.4702,
+    0.7795
+   ],
+   26.48,
+   0.0
+  ],
+  "Gold 01": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   62.0,
+   0.0
+  ],
+  "Gold 02": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   58.0,
+   0.0
+  ],
+  "Gold 03": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   65.0,
+   0.0
+  ],
+  "Gold 04": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   52.0,
+   0.0
+  ],
+  "Gold 05": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   64.0,
+   0.0
+  ],
+  "Gold 06": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   72.0,
+   0.0
+  ],
+  "Gold 07": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   67.0,
+   0.0
+  ],
+  "Gold 08": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   62.0,
+   0.0
+  ],
+  "Gold 09": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   72.0,
+   0.0
+  ],
+  "Gold 10": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   58.0,
+   0.0
+  ],
+  "Gold 11": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   66.0,
+   0.0
+  ],
+  "Gold 12": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   76.0,
+   0.0
+  ],
+  "Gold 13": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   73.0,
+   0.0
+  ],
+  "Gold 14": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0229
+   ],
+   78.0,
+   0.0
+  ],
+  "Gold 15": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.1013
+   ],
+   86.0,
+   0.0
+  ],
+  "Gold 16": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   68.0,
+   0.0
+  ],
+  "Gold 17": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   64.0,
+   0.0
+  ],
+  "Gold 18": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   75.0,
+   0.0
+  ],
+  "Gold 19": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   66.0,
+   0.0
+  ],
+  "Gold 20": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   68.0,
+   0.0
+  ],
+  "Gold 21": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   74.0,
+   0.0
+  ],
+  "Gold 23": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -10.0
+   ],
+   65.0,
+   0.0
+  ]
+ },
+ "col": {
+  "11  /  Salle of the setting sun": [
+   35,
+   false
+  ],
+  "01 / Clerestory": [
+   10,
+   false
+  ],
+  "12    /    The old court": [
+   116,
+   false
+  ],
+  "00   /   Garden • lenses": [
+   6,
+   false
+  ],
+  "25   /   Off the path": [
+   85,
+   false
+  ]
+ },
+ "lights": [
+  "Cast light • corner",
+  "Cast light • corner.001",
+  "Cast light • corner.002",
+  "Cast light • corner.003",
+  "Last shaft of daylight",
+  "Zenith • burnished lantern",
+  "North / cool air",
+  "North / cool air.001",
+  "North / cool air.002",
+  "West / silk",
+  "West / silk.001",
+  "Plaster return",
+  "Open arch • returning gold",
+  "Spill • pearl sky",
+  "Low sun across the branches",
+  "Tower return",
+  "Open sky",
+  "Warm stone • bounce",
+  "Walnut • bouncing sunlight",
+  "North building • sky",
+  "Pinlight • window",
+  "Copper • reflected edge"
+ ],
+ "end": 120,
+ "ev": 0.0,
+ "view": "AgX",
+ "variant": "canopy+sweep+tiles+raised+slant+grasp+plant+marshal+facing+keeper+auricle+louvers+feather+sidepart+portrait+iris+candle+traverse+downy+graft+resin+draught+inlaid+portico+triglyph+watch+eastlight+pivot+chalk+honed+leaded+gilding+nacre+groundglass+linen+braid+umberwind+leafmould+glide+cast.Kei.20+cast.Milo.13+cast.Sora.8+cast.Issa.22+apricot+bristle+turn+root+domes+marksman+layover+clearpath+threshold+drift+velum+moat+lace+copperleaf+caught+arrest+lookout+goldstep+skiff+reach+followwind+bed+patient+leafcam.22+treacle+rustle+vista+windrows",
+ "size": 254
+}

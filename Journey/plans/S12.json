@@ -1,0 +1,121 @@
+{
+ "cam": "XII   /   the last exercise",
+ "views": {
+  "Sala • rear": [
+   [
+    8.338,
+    6.132,
+    2.33
+   ],
+   [
+    -0.857,
+    -2.483,
+    2.537
+   ],
+   23.0,
+   0.0
+  ],
+  "Sala • fitted": [
+   [
+    -4.324,
+    -6.971,
+    1.111
+   ],
+   [
+    -5.662,
+    -8.728,
+    1.416
+   ],
+   49.0,
+   0.0
+  ],
+  "Sala • sunward": [
+   [
+    2.351,
+    -6.716,
+    1.353
+   ],
+   [
+    -3.276,
+    4.819,
+    3.471
+   ],
+   26.0,
+   0.0
+  ],
+  "Sala • threshold": [
+   [
+    13.39,
+    0.184,
+    1.48
+   ],
+   [
+    -0.0,
+    0.416,
+    2.146
+   ],
+   21.0,
+   0.0
+  ],
+  "XII   /   the last exercise": [
+   [
+    3.3233,
+    -0.6953,
+    1.7859
+   ],
+   [
+    12.7954,
+    0.4854,
+    2.0742
+   ],
+   23.72,
+   0.0
+  ]
+ },
+ "col": {
+  "11  /  Salle of the setting sun": [
+   35,
+   false
+  ],
+  "01 / Clerestory": [
+   10,
+   false
+  ],
+  "12    /    The old court": [
+   82,
+   false
+  ],
+  "00   /   lenses": [
+   5,
+   false
+  ],
+  "41   /   Out into the air": [
+   158,
+   false
+  ]
+ },
+ "lights": [
+  "Cast light • corner",
+  "Cast light • corner.001",
+  "Cast light • corner.002",
+  "Cast light • corner.003",
+  "Last shaft of daylight",
+  "Zenith • burnished lantern",
+  "North / cool air",
+  "North / cool air.001",
+  "North / cool air.002",
+  "West / silk",
+  "West / silk.001",
+  "Plaster return",
+  "Open arch • returning gold",
+  "Spill • pearl sky",
+  "Low sun across the branches",
+  "Tower return",
+  "Open sky"
+ ],
+ "end": 120,
+ "ev": 0.0,
+ "view": "AgX",
+ "variant": "canopy+tiles+raised+slant+grasp+plant+marshal+facing+keeper+auricle+louvers+feather+sidepart+portrait+iris+candle+traverse+downy+graft+resin+draught+inlaid+portico+triglyph+watch+eastlight+pivot+chalk+honed+leaded+gilding+nacre+groundglass+linen+umberwind+leafmould+glide+cast.Kei.20+cast.Milo.13+cast.Sora.8+cast.Issa.22+apricot+bristle+turn+root+domes+marksman+layover+clearpath+threshold+beckon+lilt+tuck+gird+roundel+ferrulefit+phrase+samite+level+roll+grounded+knuckle+footfall+turnup+linethread+pocket+waistband+reed+narrowband+tang+flax+scallop+herringbone+vista",
+ "size": 292
+}

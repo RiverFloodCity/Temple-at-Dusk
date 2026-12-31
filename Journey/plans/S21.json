@@ -1,0 +1,252 @@
+{
+ "cam": "XXI   /   last flight",
+ "views": {
+  "Loggia • along the wall": [
+   [
+    -9.129,
+    1.374,
+    1.492
+   ],
+   [
+    1.122,
+    -0.368,
+    1.743
+   ],
+   32.0,
+   0.0
+  ],
+  "Loggia • inward": [
+   [
+    1.953,
+    2.682,
+    1.414
+   ],
+   [
+    -3.397,
+    -2.104,
+    1.777
+   ],
+   23.0,
+   0.0
+  ],
+  "Loggia • brass": [
+   [
+    -1.029,
+    2.216,
+    1.142
+   ],
+   [
+    -2.153,
+    3.118,
+    0.811
+   ],
+   52.0,
+   0.0
+  ],
+  "Loggia • close fillets": [
+   [
+    -1.516,
+    2.682,
+    1.207
+   ],
+   [
+    -9.9242,
+    7.3131,
+    -1.5957
+   ],
+   55.0,
+   0.0
+  ],
+  "Loggia • chisel": [
+   [
+    -1.332,
+    0.911,
+    1.571
+   ],
+   [
+    -3.555,
+    1.363,
+    1.187
+   ],
+   44.0,
+   0.0
+  ],
+  "Loggia • sweep": [
+   [
+    0.442,
+    1.682,
+    0.964
+   ],
+   [
+    -1.908,
+    3.006,
+    0.787
+   ],
+   47.0,
+   0.0
+  ],
+  "Welcoming committee": [
+   [
+    -4.291,
+    -5.041,
+    1.976
+   ],
+   [
+    -6.899,
+    -1.096,
+    1.373
+   ],
+   36.0,
+   0.0
+  ],
+  "Earrings": [
+   [
+    -0.319,
+    -1.43,
+    1.622
+   ],
+   [
+    -0.359,
+    -0.108,
+    1.594
+   ],
+   77.0,
+   0.0
+  ],
+  "XXI   /   last flight": [
+   [
+    -0.2628,
+    0.6648,
+    3.7373
+   ],
+   [
+    -5.0813,
+    17.1387,
+    -4.5452
+   ],
+   31.62,
+   0.0
+  ]
+ },
+ "col": {
+  "59  /  Structural bays": [
+   20,
+   false
+  ],
+  "Reception   /   clearance and ledger": [
+   4,
+   false
+  ],
+  "60  /  The last guests": [
+   169,
+   false
+  ],
+  "61  /  Late-running lights": [
+   64,
+   false
+  ],
+  "62  /  Light between two arches": [
+   9,
+   false
+  ],
+  "00  /  An aside": [
+   9,
+   false
+  ],
+  "97    /   Eye light": [
+   6,
+   false
+  ],
+  "62  /  Evening watch   ·   from the west arcade": [
+   88,
+   false
+  ]
+ },
+ "lights": [
+  "Stolen dusk",
+  "Ivory core",
+  "Portal sconce",
+  "Ivory core.001",
+  "Portal sconce.001",
+  "Pier cap",
+  "Pier cap.001",
+  "Ivory core.002",
+  "Portal sconce.002",
+  "Ivory core.003",
+  "Portal sconce.003",
+  "Pier cap.002",
+  "Pier cap.003",
+  "Ivory core.004",
+  "Portal sconce.004",
+  "Ivory core.005",
+  "Portal sconce.005",
+  "Pier cap.004",
+  "Pier cap.005",
+  "Ivory core.006",
+  "Portal sconce.006",
+  "Ivory core.007",
+  "Portal sconce.007",
+  "Pier cap.006",
+  "Pier cap.007",
+  "Sky through the arch",
+  "Top return",
+  "Waiting lamp",
+  "Sky through the arch.001",
+  "Top return.001",
+  "Waiting lamp.001",
+  "Sky through the arch.002",
+  "Top return.002",
+  "Sky through the arch.003",
+  "Top return.003",
+  "Waiting lamp.002",
+  "Sky through the arch.004",
+  "Top return.004",
+  "Waiting lamp.003",
+  "Pool of apricot",
+  "Edge of the highway",
+  "Copper across the floor",
+  "Shaft of moonlight",
+  "Cold feather",
+  "Blue leaves • upper door",
+  "Blue leaves • side return",
+  "Burnished rail",
+  "Under the thumb",
+  "Rim • last gleam",
+  "Rim • long room",
+  "Last glint",
+  "Reflected gauze",
+  "Light in the filigree",
+  "Cold arc",
+  "Violet ribbon",
+  "Soft fill • reflected marble",
+  "Pale sliver of blue",
+  "Catch • north",
+  "Glance in the hairpin",
+  "Trace over the rail",
+  "Pier • gold lip",
+  "Pier • room beyond",
+  "Opening under the lintel",
+  "Lower marble",
+  "Amber • through far arch",
+  "Ivory • between columns",
+  "Slate • along cornice",
+  "Cerulean • along cornice",
+  "Recess • velvet return",
+  "Brass • thumb",
+  "Paving • leather",
+  "Vesper • doorway",
+  "Vesper • return",
+  "Silk edge 1",
+  "Silk edge 2",
+  "Silk edge 3",
+  "Eye • clerestory return",
+  "Eye • clerestory return.001",
+  "Eye • north rose",
+  "Reflection from the reader"
+ ],
+ "end": 96,
+ "ev": 0.0,
+ "view": "AgX",
+ "variant": "mauve+spark+slip+river+relay+harbour+plant+marshal+ease+portrait+root+nape+insignia+iris+candle+bristle+jaw+aside+silk+bridge+lastlook+umber+parting+swing+serein+arcade+silversmith+transit+lounge+couching+linework+catchlight+pads+crystal+warrant+hover+register+padform+relax+eaves+unfold+fluting+twill+constellations+sundial+reserve+lampwick+cast.Eran.3+cast.Vela.35+ballast+gloaming+oiled+passing+repose+tuck+dart+lilt+tuck+gird+roundel+ferrulefit+phrase+gore+dockmaster+breakaway+folded+silklight+refit+level+roll+grounded+footfall+carpal+carpalLeft+unlace+tenderness+linger+sash+followthrough+remnant+aftertouch+loosen+buckle+sidelight+filaree+verdigris+patience+morocco+bridle+cordon+strapline+landfall+crosslight+fireclay+prestep+lanternlight+cameo+vista+evening_watch+altofit",
+ "size": 371
+}

@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")/.."
+export BLENDER_USER_CONFIG=$PWD/cache/blender BLENDER_USER_SCRIPTS=$PWD/cache/scripts PULSE_SERVER=unix:/dev/null
+export PYTHONDONTWRITEBYTECODE=1 XDG_CACHE_HOME=$PWD/cache TMPDIR=$PWD/cache/temp PYTHONNOUSERSITE=1
+export OMP_NUM_THREADS=3 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+exec nice -n 17 ionice -c2 -n7 "$HOME/blender-5.2.1/blender" -b --factory-startup --disable-autoexec -noaudio -t 7 --python-exit-code 1 -P "bin/$1.py" -- "${@:2}"

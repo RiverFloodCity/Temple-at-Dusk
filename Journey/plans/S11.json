@@ -1,0 +1,155 @@
+{
+ "cam": "XI   /   catch",
+ "views": {
+  "Sala • rear": [
+   [
+    8.338,
+    6.132,
+    2.33
+   ],
+   [
+    -0.857,
+    -2.483,
+    2.537
+   ],
+   23.0,
+   0.0
+  ],
+  "Sala • fitted": [
+   [
+    -4.324,
+    -6.971,
+    1.111
+   ],
+   [
+    -5.662,
+    -8.728,
+    1.416
+   ],
+   49.0,
+   0.0
+  ],
+  "Sala • sunward": [
+   [
+    2.351,
+    -6.716,
+    1.353
+   ],
+   [
+    -3.276,
+    4.819,
+    3.471
+   ],
+   26.0,
+   0.0
+  ],
+  "Sala • threshold": [
+   [
+    13.39,
+    0.184,
+    1.48
+   ],
+   [
+    -0.0,
+    0.416,
+    2.146
+   ],
+   21.0,
+   0.0
+  ],
+  "XI   /   catch": [
+   [
+    3.5166,
+    -6.3707,
+    0.7436
+   ],
+   [
+    -0.1604,
+    -1.5512,
+    1.6091
+   ],
+   22.8,
+   0.0
+  ],
+  "Kei • hands": [
+   [
+    -0.39,
+    -2.459,
+    0.831
+   ],
+   [
+    5.1751,
+    5.7816,
+    1.8905
+   ],
+   62.0,
+   0.0
+  ],
+  "Kei • heel": [
+   [
+    0.477,
+    -3.335,
+    0.287
+   ],
+   [
+    -0.023,
+    -1.45,
+    0.247
+   ],
+   57.0,
+   0.0
+  ]
+ },
+ "col": {
+  "11  /  Salle of the setting sun": [
+   35,
+   false
+  ],
+  "01 / Clerestory": [
+   16,
+   false
+  ],
+  "00   /   lenses": [
+   7,
+   false
+  ],
+  "40   /   Circle of students": [
+   278,
+   false
+  ],
+  "97    /   Eye light": [
+   1,
+   false
+  ]
+ },
+ "lights": [
+  "Cast light • corner",
+  "Cast light • corner.001",
+  "Cast light • corner.002",
+  "Cast light • corner.003",
+  "Last shaft of daylight",
+  "Clerestory • glint over the eyebrow",
+  "Returned in the pupil • gilded lower sill",
+  "Paper • on the floor",
+  "Sky • classroom",
+  "Reflected sun • edge",
+  "West return • eyelight",
+  "Zenith • burnished lantern",
+  "North / cool air",
+  "North / cool air.001",
+  "North / cool air.002",
+  "West / silk",
+  "West / silk.001",
+  "Plaster return",
+  "Spill • Kei",
+  "Spill • Kei.001",
+  "Spill • Kei.002",
+  "Spill • Kei.003",
+  "Silk edge 1"
+ ],
+ "end": 120,
+ "ev": 0.0,
+ "view": "AgX",
+ "variant": "tiles+raised+slant+spark+turn+grasp+marshal+facing+keeper+balance+portrait+iris+candle+auricle+louvers+front+attuned+feather+sidepart+bristle+reed+tension+turning+downy+tutor+sheathe+together+isolate+portico+triglyph+watch+eastlight+pivot+chalk+honed+leaded+gilding+nacre+groundglass+inlaid+linen+glide+cast.Kei.20+cast.Milo.13+cast.Sora.8+cast.Issa.22+domes+apricot+reach+cradle+shard+turnup+narrowband+tierce+redoubt+piping+guardfold+edgefold+slatecap+vista+resting",
+ "size": 339
+}

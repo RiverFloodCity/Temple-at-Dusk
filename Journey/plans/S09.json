@@ -1,0 +1,238 @@
+{
+ "cam": "IX   /   still locked",
+ "views": {
+  "Archivum • reverse": [
+   [
+    -0.8,
+    -15.17,
+    4.33
+   ],
+   [
+    0.44,
+    -37.1,
+    3.618
+   ],
+   25.0,
+   0.0
+  ],
+  "Archivum • catwalk": [
+   [
+    3.824,
+    -23.721,
+    5.937
+   ],
+   [
+    -2.694,
+    -30.146,
+    3.419
+   ],
+   26.0,
+   0.0
+  ],
+  "Archivum • rack": [
+   [
+    -3.665,
+    -23.051,
+    1.584
+   ],
+   [
+    -5.17,
+    -23.689,
+    1.458
+   ],
+   54.0,
+   0.0
+  ],
+  "Archivum • bronze": [
+   [
+    2.944,
+    -24.01,
+    1.75
+   ],
+   [
+    4.047,
+    -26.04,
+    1.755
+   ],
+   74.0,
+   0.0
+  ],
+  "Archivum • nexus": [
+   [
+    1.65,
+    6.4,
+    1.36
+   ],
+   [
+    -0.59,
+    -7.56,
+    7.44
+   ],
+   21.0,
+   0.0
+  ],
+  "VII   /   via sapientiae": [
+   [
+    -0.9047,
+    -36.8068,
+    1.805
+   ],
+   [
+    -0.3545,
+    -23.1897,
+    3.5362
+   ],
+   24.23,
+   0.0
+  ],
+  "IX   /   still locked": [
+   [
+    -2.6005,
+    27.0946,
+    1.5277
+   ],
+   [
+    -1.1643,
+    35.4993,
+    2.5738
+   ],
+   24.42,
+   0.0
+  ]
+ },
+ "col": {
+  "01   /   Hall of Records": [
+   27,
+   false
+  ],
+  "05   /   practical lights": [
+   92,
+   false
+  ],
+  "00   /   lens": [
+   6,
+   false
+  ],
+  "06   /   a line of inquiry": [
+   41,
+   false
+  ],
+  "00B   /   close work": [
+   1,
+   false
+  ],
+  "Last light": [
+   1,
+   false
+  ]
+ },
+ "lights": [
+  "Vault • access spill",
+  "Reader entrance • borrowed sky",
+  "Astrolabe • centre",
+  "Cold return • leaflet",
+  "Desk pool",
+  "Desk pool.001",
+  "Desk pool.002",
+  "Desk pool.003",
+  "Desk pool.004",
+  "Scatter from volume",
+  "Scatter from volume.001",
+  "Stacks / grazing light",
+  "Scatter from volume.002",
+  "Scatter from volume.003",
+  "Portrait / iris",
+  "Stacks / grazing light.001",
+  "Scatter from volume.004",
+  "Scatter from volume.005",
+  "Portrait / iris.001",
+  "Stacks / grazing light.002",
+  "Scatter from volume.006",
+  "Scatter from volume.007",
+  "Portrait / iris.002",
+  "Stacks / grazing light.003",
+  "Scatter from volume.008",
+  "Scatter from volume.009",
+  "Portrait / iris.003",
+  "Stacks / grazing light.004",
+  "Scatter from volume.010",
+  "Scatter from volume.011",
+  "Portrait / iris.004",
+  "Stacks / grazing light.005",
+  "Scatter from volume.012",
+  "Scatter from volume.013",
+  "Stacks / grazing light.006",
+  "Scatter from volume.014",
+  "Scatter from volume.015",
+  "Portrait / iris.005",
+  "Stacks / grazing light.007",
+  "Scatter from volume.016",
+  "Scatter from volume.017",
+  "Portrait / iris.006",
+  "Stacks / grazing light.008",
+  "Scatter from volume.018",
+  "Scatter from volume.019",
+  "Portrait / iris.007",
+  "Stacks / grazing light.009",
+  "Scatter from volume.020",
+  "Scatter from volume.021",
+  "Portrait / iris.008",
+  "Stacks / grazing light.010",
+  "Scatter from volume.022",
+  "Scatter from volume.023",
+  "Portrait / iris.009",
+  "Stacks / grazing light.011",
+  "High window / frost",
+  "High window / frost.001",
+  "High window / frost.002",
+  "High window / frost.003",
+  "High window / frost.004",
+  "High window / frost.005",
+  "Far screen",
+  "Side wing / dome",
+  "Side wing / dome.001",
+  "Side wing / dome.002",
+  "Far screen.001",
+  "Side wing / dome.003",
+  "Side wing / dome.004",
+  "Side wing / dome.005",
+  "Far screen.002",
+  "Side wing / dome.006",
+  "Side wing / dome.007",
+  "Side wing / dome.008",
+  "Crown aperture",
+  "Crown mirror",
+  "North lantern / cold",
+  "North lantern / warm",
+  "Heritage • north wing",
+  "North stacks • cool",
+  "Heritage • north wing.001",
+  "North stacks • cool.001",
+  "Heritage • north wing.002",
+  "North stacks • cool.002",
+  "Heritage • north wing.003",
+  "North stacks • cool.003",
+  "Heritage • north wing.004",
+  "North stacks • cool.004",
+  "Heritage • north wing.005",
+  "North stacks • cool.005",
+  "Heritage • north wing.006",
+  "North stacks • cool.006",
+  "Heritage • north wing.007",
+  "North stacks • cool.007",
+  "Heritage • north wing.008",
+  "North stacks • cool.008",
+  "Heritage • north wing.009",
+  "North stacks • cool.009",
+  "Landing • amber shaft",
+  "Silhouette • slatted shaft",
+  "Terminal • amber",
+  "Vault • rim",
+  "Threshold • edge"
+ ],
+ "end": 96,
+ "ev": 0.0,
+ "view": "AgX",
+ "variant": "main+folio+bristle+portrait+iris+candle+fade+root+umbra+lilt+tuck+gird+roundel+ferrulefit+phrase+balance+level+roll+grounded+footfall+afterlook+indexcuff+indexpress+defer+sidefold+slack+vista",
+ "size": 168
+}

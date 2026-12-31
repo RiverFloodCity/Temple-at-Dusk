@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")/.."
+export BLENDER_USER_CONFIG=$PWD/cache/blender BLENDER_USER_SCRIPTS=$PWD/cache/scripts PULSE_SERVER=unix:/dev/null
+export PYTHONDONTWRITEBYTECODE=1 XDG_CACHE_HOME=$PWD/cache PYTHONNOUSERSITE=1
+export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+exec 9>cache/take.lock
+flock -n 9 || exit 42
+export PASS=$1
+run(){
+ UNIT=$1 TMPDIR="$RUNROOT" nice -n 7 ionice -c2 -n5 "$HOME/blender-5.2.1/blender" -b --factory-startup --disable-autoexec -noaudio -t "$2" --python-exit-code 1 -P bin/duet.py >> "$3" 2>&1
+}
+while true;do
+ export RUNROOT="$(mktemp -d "$PWD/cache/run.XXXXXX")"
+ echo "$PASS $RUNROOT" >>log/runs
+ if [ "$PASS" = compare ];then
+  run 0 14 log/Trial0.log
+  run 1 7 log/Trial1.log & a=$!
+  run 2 7 log/Trial2.log & d=$!
+  wait "$a";wait "$d";exit 0
+ fi
+ rc=0
+ if [ "$PASS" = pair ];then
+  run 1 7 log/Capture.log & a=$!
+  run 2 7 log/Capture.log & d=$!
+  wait "$a" || rc=$?
+  wait "$d" || rc=$?
+ else
+  run 0 14 log/Capture.log || rc=$?
+ fi
+ if [ "$rc" -ne 75 ] || test -e cache/hold;then tail -8 log/Capture.log;exit "$rc";fi
+ sleep 120
+done

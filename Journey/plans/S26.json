@@ -1,0 +1,149 @@
+{
+ "cam": "XXVI   /   A moment please",
+ "views": {
+  "Protocol • glazed side": [
+   [
+    -14.787,
+    -1.726,
+    1.49
+   ],
+   [
+    -12.472,
+    0.418,
+    1.332
+   ],
+   47.0,
+   0.0
+  ],
+  "Protocol • service door": [
+   [
+    -9.224,
+    -1.293,
+    1.573
+   ],
+   [
+    -12.439,
+    0.643,
+    1.257
+   ],
+   42.0,
+   0.0
+  ],
+  "Protocol • across the street": [
+   [
+    -12.646,
+    2.784,
+    1.562
+   ],
+   [
+    -12.33,
+    -1.439,
+    1.179
+   ],
+   27.0,
+   0.0
+  ],
+  "XXVI   /   A moment please": [
+   [
+    -13.2648,
+    -6.8078,
+    1.3849
+   ],
+   [
+    -12.383,
+    0.0837,
+    1.9668
+   ],
+   24.79,
+   0.0
+  ]
+ },
+ "col": {
+  "59  /  Structural bays": [
+   20,
+   false
+  ],
+  "Reception   /   clearance and ledger": [
+   4,
+   false
+  ],
+  "60  /  The other guests": [
+   218,
+   false
+  ],
+  "61  /  Late-running lights": [
+   56,
+   false
+  ],
+  "00  /  An aside": [
+   4,
+   false
+  ],
+  "97    /   Eye light": [
+   2,
+   false
+  ]
+ },
+ "lights": [
+  "Stolen dusk",
+  "Ivory core",
+  "Portal sconce",
+  "Ivory core.001",
+  "Portal sconce.001",
+  "Pier cap",
+  "Pier cap.001",
+  "Ivory core.002",
+  "Portal sconce.002",
+  "Ivory core.003",
+  "Portal sconce.003",
+  "Pier cap.002",
+  "Pier cap.003",
+  "Ivory core.004",
+  "Portal sconce.004",
+  "Ivory core.005",
+  "Portal sconce.005",
+  "Pier cap.004",
+  "Pier cap.005",
+  "Ivory core.006",
+  "Portal sconce.006",
+  "Ivory core.007",
+  "Portal sconce.007",
+  "Pier cap.006",
+  "Pier cap.007",
+  "Sky through the arch",
+  "Top return",
+  "Waiting lamp",
+  "Sky through the arch.001",
+  "Top return.001",
+  "Waiting lamp.001",
+  "Sky through the arch.002",
+  "Top return.002",
+  "Sky through the arch.003",
+  "Top return.003",
+  "Waiting lamp.002",
+  "Sky through the arch.004",
+  "Top return.004",
+  "Waiting lamp.003",
+  "Pool of apricot",
+  "Edge of the highway",
+  "Copper across the floor",
+  "Shaft of moonlight",
+  "Cold feather",
+  "Coatroom",
+  "Glazed wall",
+  "West lintel",
+  "Colour of the windows",
+  "Gold edge",
+  "Satin",
+  "Check pass",
+  "Hood • amber card",
+  "Side of bell",
+  "Silk edge 1",
+  "Silk edge 2"
+ ],
+ "end": 120,
+ "ev": 0.0,
+ "view": "AgX",
+ "variant": "mauve+spark+plant+marshal+ease+portrait+root+nape+insignia+iris+candle+bristle+jaw+aside+lastlook+umber+parting+swing+serein+silversmith+transit+lounge+couching+linework+catchlight+pads+crystal+warrant+hover+register+padform+relax+eaves+unfold+fluting+twill+constellations+sundial+reserve+lampwick+cast.Eran.3+cast.Vela.35+ballast+gloaming+oiled+passing+repose+tuck+dart+flute+flightdeck+saddle+polish+salute+scoring+oxblood+landing+silhouette+ask+invitation+porch+stroke+courtesy+headway+river+harbour+longway+lilt+tuck+gird+roundel+ferrulefit+phrase+gore+level+roll+grounded+footfall+sidelight+filaree+verdigris+patience+morocco+bridle+cordon+strapline+prestep+cameo+vista",
+ "size": 306
+}
